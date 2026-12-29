@@ -34,7 +34,7 @@ xdelta3 -d -s "원본 파일" "DraculaX_SS_Extended_KR_v1.2.xdelta" "결과 파�
 
 ## 제작과 권리
 
-「Dracula X Nocturne in the Moonlight - Extended (v1.5)」는 paul_met의 작업이며, 이 패치는 그 위에 적용하는 비공식 한글화입니다.
+검수: 드라크로아. 「Dracula X Nocturne in the Moonlight - Extended (v1.5)」는 paul_met의 작업이며, 이 패치는 그 위에 적용하는 비공식 한글화입니다.
 
 게임의 권리는 각 원저작자에게 있습니다. 패치와 패치를 적용한 게임을 판매하지 마세요. 권리자가 요청하면 내리겠습니다.
 
